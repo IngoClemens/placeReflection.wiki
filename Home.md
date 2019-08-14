@@ -15,3 +15,5 @@ The tool has two modes:
 ### Quick Zoom ###
 
 This tool creates a standard dragger context which allows to define a region for quickly setting the 2D pan/zoom of the current camera.
+
+[Place Reflection & Quick Zoom on Vimeo](https://vimeo.com/294221980)
