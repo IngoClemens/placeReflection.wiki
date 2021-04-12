@@ -1,3 +1,6 @@
+**1.2.8 (2021-04-09)**
+* Fixed errors when not dragging over a mesh.
+
 **1.2.7 (2018-12-14)**
 * Fixed that the in-view message displayed the modifier-keys in the wrong order.
 * Fixed some code typos.
